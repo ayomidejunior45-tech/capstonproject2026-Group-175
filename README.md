@@ -4,7 +4,8 @@ About the Project
 
 Welcome to Group 175’s Climate Risk and Health Predictions project!
 
-We are team members working together on a Data Science and Machine Learning capstone project. Our goal is to explore how climate-related factors may be linked to health outcomes and use data to help predict potential health risks.
+We are team members working together on a Data Science and Machine Learning capstone project.
+Our goal is to explore how climate-related factors may be linked to health outcomes and use data to help predict potential health risks.
 
 Project Overview
 
