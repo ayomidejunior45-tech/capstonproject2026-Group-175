@@ -63,6 +63,6 @@ Limitations
 
 Team
 Group leader: Emmanuel Junior Emmanuel
-Team member: Monsurat Olanike Akinleye, and  Obute Florence Chinyere.
+Team member: Obute Florence Chinyere and Monsurat Olanike Akinleye, 
 
 Group 175 – We Learn, Build, and Grow Together.
